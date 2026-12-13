@@ -69,10 +69,10 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 
 ### :writing_hand: Blog Posts :
 <!-- BLOG-POST-LIST:START -->
+- [Subarray sums divisible by k](https://dev.to/prashantrmishra/subarray-sums-divisible-by-k-3090)
 - [Check if Binary String has atmost One segment of ones](https://dev.to/prashantrmishra/check-if-binary-string-has-atmost-one-segment-of-ones-4n3g)
 - [Minimum Elements to Add to Form a Given Sum](https://dev.to/prashantrmishra/minimum-elements-to-add-to-form-a-given-sum-5b06)
 - [Number of Restricted Paths From First to Last Node](https://dev.to/prashantrmishra/number-of-restricted-paths-from-first-to-last-node-3b0)
-- [Minimum Amount of time to Brew Potion](https://dev.to/prashantrmishra/minimum-amount-of-time-to-brew-potion-lca)
 <!-- BLOG-POST-LIST:END -->
 <!---
 prashantRmishra/prashantRmishra is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
