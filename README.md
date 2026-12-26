@@ -69,10 +69,10 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 
 ### :writing_hand: Blog Posts :
 <!-- BLOG-POST-LIST:START -->
+- [Minimum Operations to reduce X to Zero](https://dev.to/prashantrmishra/minimum-operations-to-reduce-x-to-zero-acj)
 - [Koko eating banana](https://dev.to/prashantrmishra/koko-eating-banana-df2)
 - [Minimum number of days to make m bouquets](https://dev.to/prashantrmishra/minimum-number-of-days-to-make-m-bouquets-2phb)
 - [Capacity to ship packages](https://dev.to/prashantrmishra/capacity-to-ship-packages-1dm2)
-- [Magnetic force between two balls](https://dev.to/prashantrmishra/magnetic-force-between-two-balls-2a6k)
 <!-- BLOG-POST-LIST:END -->
 <!---
 prashantRmishra/prashantRmishra is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
